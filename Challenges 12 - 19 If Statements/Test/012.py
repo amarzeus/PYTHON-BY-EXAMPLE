@@ -1,5 +1,6 @@
-num = int(input("Enter a number: "))
-if num >= 20:
-    print ("Too high")
+num1 = int(input("Enter a number: "))
+num2 = int(input("Enter another number: "))
+if num1 > num2:
+    print (num2,num1)
 else:
-    print ("Thank you")
+    print (num1, num2)

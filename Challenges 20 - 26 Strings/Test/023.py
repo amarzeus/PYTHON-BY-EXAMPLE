@@ -1,0 +1,6 @@
+rhyme = input("Write first line of nursery rhyme: ")
+length = len(rhyme)
+start = int(input("Enter starting number: "))
+end = int(input("Enter ending number: "))
+section = (rhyme[start:end])
+print (section)
